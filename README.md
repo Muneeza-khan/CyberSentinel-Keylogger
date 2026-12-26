@@ -15,6 +15,3 @@ cd ~/Cyber-Sentinel-Local
 source venv/bin/activate
 python keylogger/keylogger.py start
 ctrl + q #to stop 
-
-If you want to see more projects just go there!
-https://muneeza-khan.vercel.app/
