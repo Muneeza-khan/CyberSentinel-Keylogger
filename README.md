@@ -15,3 +15,11 @@ cd ~/Cyber-Sentinel-Local
 source venv/bin/activate
 python keylogger/keylogger.py start
 ctrl + q #to stop 
+
+
+
+
+
+---
+**Built by Muneeza Khan** — WordPress, Shopify & AI Solutions Developer
+🔗 Portfolio: https://muneeza-khan.vercel.app/
