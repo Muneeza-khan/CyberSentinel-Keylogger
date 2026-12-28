@@ -8,14 +8,12 @@ CLI-based keylogger built in Python for educational and ethical cybersecurity pu
 - Live terminal output
 - Log file storage
 - Basic risk analysis
-
-
-
-
-
-
-
-
+ Usage
+```bash
+cd ~/Cyber-Sentinel-Local
+source venv/bin/activate
+python keylogger/keylogger.py start
+ctrl + q #to stop 
 
 
 
