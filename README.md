@@ -9,12 +9,14 @@ CLI-based keylogger built in Python for educational and ethical cybersecurity pu
 - Log file storage
 - Basic risk analysis
 
- Usage
-```bash
-cd ~/Cyber-Sentinel-Local
-source venv/bin/activate
-python keylogger/keylogger.py start
-ctrl + q #to stop 
+
+
+
+
+
+
+
+
 
 
 
@@ -23,3 +25,8 @@ ctrl + q #to stop
 ---
 **Built by Muneeza Khan** — WordPress, Shopify & AI Solutions Developer
 🔗 Portfolio: https://muneeza-khan.vercel.app/
+
+
+
+
+
