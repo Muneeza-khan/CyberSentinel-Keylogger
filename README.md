@@ -3,6 +3,11 @@ CLI-based keylogger built in Python for cybersecurity learning, featuring live c
  Overview
 CLI-based keylogger built in Python for educational and ethical cybersecurity purposes.
 
+---
+**Built by Muneeza Khan** — WordPress, Shopify & AI Solutions Developer
+🔗 Portfolio: https://muneeza-khan.vercel.app/
+
+
  Features
 - Capture keystrokes in real-time
 - Live terminal output
@@ -14,15 +19,6 @@ cd ~/Cyber-Sentinel-Local
 source venv/bin/activate
 python keylogger/keylogger.py start
 ctrl + q #to stop 
-
-
-
-
-
-
----
-**Built by Muneeza Khan** — WordPress, Shopify & AI Solutions Developer
-🔗 Portfolio: https://muneeza-khan.vercel.app/
 
 
 
